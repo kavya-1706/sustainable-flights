@@ -1,12 +1,12 @@
 # sustainable flight price projection
 
-collection of ML models and more, being trained and tested on a scraped flight dataset.
+collection of ML models being trained and tested on a scraped flight dataset.
 
 problem with regular price prediction is that it is not very inclusive for people who
 would want to live a sustained life, by reducing the carbon emissions they are directly
 responsible for.
 
-this attempts to solve it by considering Co2 as a factor, predicting it based on provided
+this attempts to solve it by considering Co2 emissions as a factor, predicting it based on provided
 data for the near future when a common ground can be found.
 
 this is for the people who want to travel clean WHILE still not paying absurd amounts.
@@ -15,9 +15,11 @@ we don't want cheap at ANY environmental cost, or a clean at ANY price; we want 
 
 so the model will project future price and Co2 emission of flights to find the best option to travel.
 
-## prediction target
-
-to be defined
+## features
+- data scraped using playwright from google flights
+- multiple ML models were tested for price and CO2 emission predictions- Random Forest did well in both.
+- ARIMA is used for time series price prediction
+- weighted prediction for price and CO2 Emissions (for user to define what is more important to them)
 
 ## project structure
 
