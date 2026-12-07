@@ -1,0 +1,3 @@
+.ipynb_checkpoints/
+*.debug/
+csv/pipeline_data/flights_processed.csv
